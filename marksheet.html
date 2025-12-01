@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Marksheet Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f7;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 40%;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px 40px  40px 25px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        label {
+            display: block;
+            margin: 12px 0 6px;
+            font-weight: bold;
+            color: #444;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 16px;
+        }
+        input:focus {
+            border-color: #007bff;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 25px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Marksheet Generator</h2>
+
+    <form action="http://localhost/php-assignments/student-marksheet/marksheet_process.php" method="POST">
+
+        <label>Roll Number</label>
+        <input type="text" name="roll" required>
+
+        <label>Student Name</label>
+        <input type="text" name="name" required>
+
+        <label>Student Email</label>
+        <input type="email" name="email" required>
+
+        <label>English Marks</label>
+        <input type="number" name="sub1" required>
+
+        <label>ComputerScience Marks</label>
+        <input type="number" name="sub2" required>
+
+        <label>Urdu Marks</label>
+        <input type="number" name="sub3" required>
+
+        <label>Maths Marks</label>
+        <input type="number" name="sub4" required>
+
+        <label>Islamiat Marks</label>
+        <input type="number" name="sub5" required>
+
+        <label>Pakistan Studies Marks</label>
+        <input type="number" name="sub6" required>
+
+        <label>Calculus Marks</label>
+        <input type="number" name="sub7" required>
+
+        <button type="submit">Generate Marksheet</button>
+
+    </form>
+</div>
+
+</body>
+</html>
